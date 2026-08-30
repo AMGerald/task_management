@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/AMGerald/task_management_backend.git
+[submodule "desktop_app"]
+	path = desktop_app
+	url = https://github.com/AMGerald/task_management_desktop_app.git
